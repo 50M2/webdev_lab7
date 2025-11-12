@@ -4,9 +4,13 @@ function init(){
   const input = document.getElementById('entryinput')
   
   function handleClick() {
+    //display message
     alert('Toney Boyne: ' + input.value);
-  }
 
+    //change text output to whatever the user inputted
+    document.getElementById('textoutput').textContent = input.value;
+  }
+  
   box.addEventListener('click', handleClick);
 }
 
