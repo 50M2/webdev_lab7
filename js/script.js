@@ -1,10 +1,14 @@
 function init(){
 //add your javascrip between these two lines of code
-  var alertbutton = document.getElementById('entrybutton');
-  alertbutton.addEventListener('click', function() {
-    alert('Button clicked!');
-  });
+  const box = document.getElementById('entrybutton')
+  const input = document.getElementById('entryinput')
+  
+  function handleClick() {
+    alert('Toney Boyne: ' + input.value);
+  }
 
+  box.addEventListener('click', handleClick);
+}
 
 
 
@@ -12,4 +16,4 @@ function init(){
 
 
 window.addEventListener('load', init);
-}
+
